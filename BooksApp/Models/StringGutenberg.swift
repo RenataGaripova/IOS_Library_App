@@ -9,32 +9,19 @@ import Foundation
 
 extension String {
     var gutenbergBody: String {
-        var body = self
+        // Windows line endings "\r\n" -> "\n"
+        var body = replacingOccurrences(of: "\r\n", with: "\n")
+        // Remove Project Gutenberg header
         if let start = body.range(of: "*** START OF"),
-           let lineEnd = body[start.upperBound...].firstIndex(where: { $0.isNewline }) {
-                body = String(body[body.index(after: lineEnd)...])
-            }
-        
+            let lineEnd = body[start.upperBound...].firstIndex(where: { $0.isNewline }) {
+            body = String(body[body.index(after: lineEnd)...])
+        }
+        // Remove license at the end
         if let end = body.range(of: "*** END OF") {
             body = String(body[..<end.lowerBound])
         }
-        return body.trimmingCharacters(in: .whitespacesAndNewlines)
-    }
-    
-    func cleanedGutenbergText() -> String {
-        var text = replacingOccurrences(of: "\r\n", with: "\n")
-        // Cut everything before "*** START OF THE PROJECT GUTENBERG EBOOK ... ***"
-        if let start = text.range(of: "*** START OF", options: .caseInsensitive),
-            let lineEnd = text.range(of: "\n", range: start.upperBound..<text.endIndex) {
-            text = String(text[lineEnd.upperBound...])
-        }
-        // Cut everything after "*** END OF THE PROJECT GUTENBERG EBOOK ... ***"
-        if let end = text.range(of: "*** END OF", options: .caseInsensitive) {
-            text = String(text[..<end.lowerBound])
-        }
-        // Paragraphs are separated by an empty line.
-        // Inside a paragraph lines are cut at ~70 characters, so join them with spaces.
-        let paragraphs = text
+        // Join hard line breaks inside paragraphs
+        let paragraphs = body
             .components(separatedBy: "\n\n")
             .map { paragraph in
                 paragraph

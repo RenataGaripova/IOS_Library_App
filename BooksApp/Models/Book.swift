@@ -135,7 +135,6 @@ enum Genre: CaseIterable {
     var topic: String {
         switch self {
         case .scienceFiction: return "science fiction"
-        case .mystery: return "mystery"
         default: return self.title.lowercased()
         }
     }
