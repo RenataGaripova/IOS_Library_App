@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="1Av-kJ-e3a">
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Tab Bar Controller-->
+        <scene sceneID="TXQ-sg-8GF">
+            <objects>
+                <tabBarController id="1Av-kJ-e3a" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="ZIQ-18-dIM">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="SLG-wd-NgI" kind="relationship" relationship="viewControllers" id="mcL-Wq-pPu"/>
+                        <segue destination="mIb-QL-Uo5" kind="relationship" relationship="viewControllers" id="R6s-r3-gm4"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="vEp-GR-ZPh" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-74" y="644"/>
+        </scene>
+        <!--Shelf-->
+        <scene sceneID="692-o4-iSH">
+            <objects>
+                <viewControllerPlaceholder storyboardIdentifier="Shelf" storyboardName="Shelf" id="SLG-wd-NgI" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Shelf" id="nXp-t4-0Wr">
+                        <imageReference key="image" image="books.vertical" catalog="system" symbolScale="medium"/>
+                        <imageReference key="landscapeImage" image="books.vertical" catalog="system" symbolScale="medium"/>
+                        <imageReference key="largeContentSizeImage" image="books.vertical" catalog="system" symbolScale="medium"/>
+                        <imageReference key="selectedImage" image="books.vertical" catalog="system" symbolScale="medium"/>
+                    </tabBarItem>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="1XE-aV-frz" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-602" y="1049"/>
+        </scene>
+        <!--Catalog-->
+        <scene sceneID="Jeq-I7-UmY">
+            <objects>
+                <viewControllerPlaceholder storyboardIdentifier="Catalog" storyboardName="Catalog" id="mIb-QL-Uo5" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Catalog" id="h1Z-QO-Tfd">
+                        <imageReference key="image" image="square.grid.2x2" catalog="system" symbolScale="medium"/>
+                        <imageReference key="largeContentSizeImage" image="square.grid.2x2" catalog="system" symbolScale="medium"/>
+                        <imageReference key="selectedImage" image="square.grid.2x2" catalog="system" symbolScale="medium" variableValue="0.80000000000000004"/>
+                    </tabBarItem>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="2Gy-k0-WMt" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-410" y="1049"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="books.vertical" catalog="system" width="128" height="107"/>
+        <image name="square.grid.2x2" catalog="system" width="128" height="114"/>
+    </resources>
+</document>
