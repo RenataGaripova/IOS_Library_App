@@ -1,6 +1,7 @@
 import UIKit
 
 class BookDetailsViewController: UIViewController {
+    // MARK: - Outlets
     @IBOutlet private weak var coverImageView: UIImageView!
     @IBOutlet private weak var titleLabel: UILabel!
     @IBOutlet private weak var authorLabel: UILabel!
@@ -11,7 +12,7 @@ class BookDetailsViewController: UIViewController {
     @IBOutlet private weak var summaryLabel: UILabel!
     @IBOutlet private weak var favoriteButton: UIBarButtonItem!
     @IBOutlet private weak var readButton: UIButton!
-    
+    // MARK: - Properties
     var book: GutendexBook?
     private let service = BookService.shared
     private let shelf = ShelfStorage.shared

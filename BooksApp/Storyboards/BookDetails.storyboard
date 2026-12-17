@@ -22,7 +22,7 @@
                                 <rect key="frame" x="0.0" y="172" width="393" height="612"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="wSM-qn-MBU">
-                                        <rect key="frame" x="16" y="16" width="361" height="647.66666666666663"/>
+                                        <rect key="frame" x="16" y="16" width="361" height="468.33333333333331"/>
                                         <subviews>
                                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="1WW-C1-XyL">
                                                 <rect key="frame" x="0.0" y="0.0" width="361" height="220"/>
@@ -145,8 +145,8 @@
                                                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="5BP-TM-VNo">
                                                                 <rect key="frame" x="0.0" y="0.0" width="117.66666666666667" height="60"/>
                                                                 <subviews>
-                                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" text="SIZE" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eP6-v8-JIi">
-                                                                        <rect key="frame" x="43" y="0.0" width="31.666666666666671" height="32"/>
+                                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" text="DOWNLOADS" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eP6-v8-JIi">
+                                                                        <rect key="frame" x="11.333333333333371" y="0.0" width="95.333333333333329" height="32"/>
                                                                         <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                                         <color key="textColor" systemColor="secondaryLabelColor"/>
                                                                         <nil key="highlightedColor"/>
@@ -215,9 +215,8 @@
                                                 <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
-                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ufr-6v-0LM">
-                                                <rect key="frame" x="0.0" y="468.33333333333331" width="361" height="179.33333333333331"/>
-                                                <string key="text">Frankenstein is an 1818 Gothic novel written by English author Mary Shelley. It tells the story of Victor Frankenstein, a young scientist who creates a sapient creature from different body parts in an unorthodox scientific experiment. Shelley started writing the story when she was 18 and staying in Bath,[2] and the first edition was published anonymously in London on 1 January 1818, when she was 20. Her name first appeared in a French translation published in Paris in 1821.</string>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ufr-6v-0LM">
+                                                <rect key="frame" x="0.0" y="468.33333333333337" width="361" height="0.0"/>
                                                 <fontDescription key="fontDescription" type="system" weight="light" pointSize="15"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
@@ -276,7 +275,7 @@
                         <outlet property="formatLabel" destination="V6w-Qc-Trh" id="lZG-Sh-3jO"/>
                         <outlet property="languageLabel" destination="qTY-Jj-Zpr" id="PMS-J9-ffY"/>
                         <outlet property="readButton" destination="GQb-99-Y87" id="XBo-89-92A"/>
-                        <outlet property="summaryLabel" destination="PWV-BW-fQc" id="h4T-Ly-UnD"/>
+                        <outlet property="summaryLabel" destination="ufr-6v-0LM" id="BhV-Ye-PRt"/>
                         <outlet property="titleLabel" destination="8pe-YD-9lZ" id="039-IX-Iez"/>
                     </connections>
                 </viewController>
